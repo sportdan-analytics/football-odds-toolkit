@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "football-odds-toolkit"
+version = "0.1.0"
+description = "Pure-Python toolkit for margin removal, integer/quarter Asian line settlement, and closing-line evaluation on historical football odds"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sportdan Analytics", email = "info@sportdan.ru" }]
+keywords = ["football", "odds", "statistics", "margin", "asian-handicap", "backtest"]
+
+[project.urls]
+Homepage = "https://sportdan.ru"
+Repository = "https://github.com/sportdan-analytics/football-odds-toolkit"
+Documentation_RU = "https://github.com/sportdan-analytics/football-odds-toolkit/blob/main/README.ru.md"
+ArchiveLines = "https://sportdan.ru/scanner/archive-lines"
