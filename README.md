@@ -19,6 +19,7 @@ Manual spreadsheet and script evaluations on historical football odds commonly s
 - `football_odds.margin` — total market overround (`compute_overround`), proportional normalization (`remove_margin_proportional`), power-method de-vigging via binary search (`remove_margin_power`), and de-vigged fair prices (`fair_odds`).
 - `football_odds.settlement` — exact settlement for whole (`.0`), half (`.5`), and quarter (`.25`, `.75`) totals (`settle_total`) and Asian handicaps (`settle_handicap`), plus three-way European handicap (`settle_european_handicap`).
 - `football_odds.backtest` — entry price edge against the de-vigged closing market (`closing_line_edge`) and sample summary (`summarize_records`) reporting turnover return across both total entries and resolved non-push outcomes.
+- `football_odds.calibration` — strict pre-kickoff tick filtering (`OddsTick`, `filter_prekickoff_ticks`) preventing in-play leakage into closing snapshots, ordinal `1X2` Ranked Probability Score (`ranked_probability_score_1x2`), binary Brier score (`brier_score`), Dixon-Coles low-score dependence grid (`dixon_coles_tau`, `poisson_1x2_probs`), and push-aware expected value on integer lines (`ev_with_push`).
 
 ## Quick Example
 
@@ -73,6 +74,7 @@ Full Russian documentation is available in **[README.ru.md](./README.ru.md)**.
   - [Quarter-Goal Asian Totals (`.25` / `.75`)](https://sportdan.ru/blog/aziatskiy-total)
   - [Asian Handicap Split Rules](https://sportdan.ru/blog/aziatskaya-fora)
   - [Three-Way European Handicap](https://sportdan.ru/blog/evropeyskiy-gandikap-v-stavkah)
+  - [Odds Movement Charts & Closing Snapshots](https://sportdan.ru/blog/dvizhenie-koefficientov-na-grafike)
 
 ## License
 

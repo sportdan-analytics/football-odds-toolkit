@@ -19,6 +19,7 @@
 - `football_odds.margin` — расчёт суммарной маржи рынка (`compute_overround`), пропорциональное снятие маржи (`remove_margin_proportional`), степенная очистка с учётом перекоса на длинных котировках (`remove_margin_power`) и расчёт справедливых коэффициентов (`fair_odds`).
 - `football_odds.settlement` — точный расчёт целых (`.0`), полуцелых (`.5`) и четвертных (`.25`, `.75`) тоталов (`settle_total`) и фор (`settle_handicap`), а также трёхисходного европейского гандикапа (`settle_european_handicap`).
 - `football_odds.backtest` — оценка запаса коэффициента входа относительно очищенной линии закрытия (`closing_line_edge`) и сводный отчёт (`summarize_records`) с раздельным расчётом показателей ко всем отобранным матчам и к разрешившимся исходам без возвратов.
+- `football_odds.calibration` — строгая фильтрация сырых прематч-тиков до стартового свистка (`OddsTick`, `filter_prekickoff_ticks`) без утечки live-котировок в цену закрытия, расчёт `Ranked Probability Score` для упорядоченного рынка `1X2` (`ranked_probability_score_1x2`), `Brier Score` (`brier_score`), пуассоновская сетка счетов с поправкой Диксона — Коулза (`dixon_coles_tau`, `poisson_1x2_probs`) и точное матожидание целых линий с учётом вероятности возврата `1,00` (`ev_with_push`).
 
 ## Быстрый пример
 
@@ -71,6 +72,7 @@ python -m unittest discover -s tests -v
   - [Азиатский четвертной тотал (.25 и .75)](https://sportdan.ru/blog/aziatskiy-total)
   - [Азиатская фора и деление на два полушага](https://sportdan.ru/blog/aziatskaya-fora)
   - [Европейский трёхисходный гандикап](https://sportdan.ru/blog/evropeyskiy-gandikap-v-stavkah)
+  - [Движение коэффициентов на графике и срез закрытия](https://sportdan.ru/blog/dvizhenie-koefficientov-na-grafike)
 
 ## Лицензия
 
